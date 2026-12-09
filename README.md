@@ -1,45 +1,56 @@
-# Blazor Rich Text Editor — Export to PDF
+# Blazor Rich Text Editor - Export to PDF
 
 A Blazor sample demonstrating how to export Rich Text Editor content to a downloadable PDF.
 
 ## Project Overview
 
-This sample shows how to capture HTML content from the Blazor Rich Text Editor and convert it to a PDF for download. The example demonstrates calling an export service (server-side or client-side) that renders the editor content to PDF and returns the file to the browser.
+This sample shows how to capture HTML content from the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) and convert it to a PDF for download. The example demonstrates calling an export service (server-side or client-side) that renders the editor content to PDF and returns the file to the browser.
 
-## Key Points
+## Features
 
-- Export Rich Text Editor content to PDF
-- Demonstrates calling an export service from a button action
-- Uses Syncfusion document/pdf libraries for conversion (where applicable)
+- **PDF export support** - Demonstrates how to export Rich Text Editor content as a PDF document.
+- **Rich content preservation** - Retains text formatting, headings, lists, tables, and other content elements during PDF export.
+- **Document generation** - Converts editor content into a portable PDF format suitable for sharing, printing, and archiving.
+- **One-click export** - Allows users to generate and download PDF files directly from the Rich Text Editor.
+- **Formatted output** - Preserves the visual structure and styling of the source content in the exported document.
+- **Cross-platform compatibility** - Produces PDF files that can be viewed consistently across different devices and operating systems.
+- **Content sharing and Distribution** - Simplifies the process of distributing reports, articles, and business documents in a widely accepted format.
+- **Custom export workflow** - Demonstrates how to integrate PDF export functionality into content authoring and document management applications.
+- **Syncfusion Rich Text Editor integration** - Showcases PDF export capabilities using the Syncfusion Blazor Rich Text Editor component.
 
 ## Prerequisites
 
-- .NET 8.0 SDK
-- Visual Studio 2022+ or VS Code
-- Syncfusion license (if required by NuGet packages)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Setup & Running Steps
+## How to run the project
 
-Installation
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/blazor-richtexteditor-export-pdf.git
-cd blazor-richtexteditor-export-pdf
-```
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorRichTextEditorToPDF.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-Restore NuGet packages
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorRichTextEditorToPDF.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-Run the application
+* Run the application:
 
 ```bash
 dotnet run
 ```
 
-Or open `RichTextEditor.sln` in Visual Studio and run (F5).
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
@@ -56,5 +67,5 @@ This sample is provided for demonstration purposes. For issues, open an issue in
 
 ## See also
 
-- [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
-- [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
+- [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/export-word?theme=fluent2)
+- [Documentation](https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/import-export#export-to-pdf--microsoft-word)
