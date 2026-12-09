@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Collections.Generic;
 using System.Linq;
@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using Syncfusion.Pdf;
 using Syncfusion.HtmlConverter;
 
-namespace BlazorRichTextEditorToPDF.Data
+namespace BlazorRichTextEditorToPDF.Services
 {
     public class ExportService
     {
